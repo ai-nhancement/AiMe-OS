@@ -68,6 +68,16 @@ This is a privately-owned cognitive stack, not a thin client over someone else's
 
 ---
 
+## The bet — and where it stands
+
+The wager behind AiMe is simple: **coordination can stand in for raw parameters.** Do the sensing, recall, grounding, and composition in the *architecture* — hand the language model a context that's already coherent and evidence-linked — and the model itself doesn't need to be enormous. It needs to render well over good context. A frontier model carries that scaffolding implicitly, baked into weights you rent; AiMe externalizes it.
+
+In daily use, the bet is bearing out: the system holds grounded, connected, self-aware conversation — recalling the right memory, citing the real source, picking up threads from weeks ago — on a **local ~12B model running on the operator's own hardware.** No API, no rate limit, no rented frontier.
+
+It's an honest work in progress. The next step is to **measure** that interaction quality against frontier baselines the same way the individual specialists already were — a local 4B value model scored F1 0.91 against human labels; a local resistance model reproduced its cloud target at 86.6% agreement. The felt result is here; the numbers are the next chapter.
+
+---
+
 ## The non-negotiables
 
 The whole system is organized around guarantees that hold *by construction*, not by good behavior:
